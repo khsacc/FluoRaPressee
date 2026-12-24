@@ -277,4 +277,8 @@ rather than blocking the GUI thread on `join()`.
 - User-facing manual content (installation, usage, API reference) lives in `docs-site/` (a Docusaurus
   site published to GitHub Pages; manual screenshots live under `docs-site/static/img/manual/`), not
   internal developer docs (those live in `work/`).
+  - `work/` contains local working documents and is excluded from Git by `.gitignore`. Keep these
+    files on disk, but do not add or force-add them to Git. References to `work/` in this file are
+    optional local context; those documents may be absent in other checkouts. Keep required shared
+    guidance in tracked documentation or this file.
   - In the markdown files in `docs-site/`, LaTeX notation ($...$, $$...$$) can be used.

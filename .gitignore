@@ -5,6 +5,7 @@
 .DS_Store
 /offline_packages/
 /scripts/
+/work/
 # Windows build
 /build/
 /dist/
